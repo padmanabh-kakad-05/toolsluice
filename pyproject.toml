@@ -1,7 +1,7 @@
 [project]
 name = "toolsluice"
 version = "0.1.0"
-description = "Add your description here"
+description = "Record, replay, fault-inject and guard LLM agent tool calls, with reproducible benchmarks"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = []
